@@ -1,0 +1,9 @@
+{
+  "ticket_id": "TKT-001",
+  "order_id": "ORD-2001",
+  "issue": "Customer reports the item stopped working after two days.",
+  "priority": "medium",
+  "status": "draft_not_saved",
+  "created_by": "assistant_draft",
+  "approved_by_human": false
+}
